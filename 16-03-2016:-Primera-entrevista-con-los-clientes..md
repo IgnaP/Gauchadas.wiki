@@ -1,4 +1,4 @@
-16/03/2016 
+16/03/2016 11:00hs
 Primera entrevista con los clientes.
 Lugar: Facultad de Informatica, Unlp.
 Objetivo: conocer el dominio del proyecto.
