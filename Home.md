@@ -1,3 +1,1 @@
-Welcome to the Ing2 wiki!
-
-dhsdhsdja
+Ing 2
