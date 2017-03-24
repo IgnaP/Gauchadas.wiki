@@ -1,4 +1,4 @@
-### Primera entrevista con los clientes.
+### Primera entrevista con los clientes
 
 * Lugar: Facultad de Informatica, Unlp.
 * Fecha: 16/03/2017 11:00hs
