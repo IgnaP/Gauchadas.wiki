@@ -1,9 +1,9 @@
-Grupo 18
+### Grupo 18
 
 Integrantes:
 
-Andrade, Ivana Micaela.
-Martinez, Constanza.
-Posada, Ignacio.
+* Andrade, Ivana Micaela.
+* Martinez, Constanza.
+* Posada, Ignacio.
 
 Blog: Gauchadas.
