@@ -1,3 +1,3 @@
-21/03/2017 11:00hs.
-Lugar: Facultad de Informatica, Unlp.
-Objetivo: terminar formalmente la entrevista 1 y formular preguntas para la 2da entrevista con los clientes.
+* Fecha: 21/03/2017 11:00hs
+* Lugar: Facultad de Informatica, Unlp.
+* Objetivo: terminar formalmente la primera entrevista y formular preguntas para la segunda entrevista con los clientes.
