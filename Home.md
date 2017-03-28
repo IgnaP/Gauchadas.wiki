@@ -1,3 +1,5 @@
+## ICI
+
 ### Grupo 18
 
 Integrantes:
@@ -6,4 +8,4 @@ Integrantes:
 * Martinez, Constanza.
 * Posada, Ignacio.
 
-Blog: Gauchadas.
+Proyecto: Gauchadas
