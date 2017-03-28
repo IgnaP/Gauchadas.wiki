@@ -1,1 +1,4 @@
 28/03/2017 Reunion de grupo
+*Hora: 11hs.
+*Lugar: Facultad de Informatica, Unlp.
+*Objetivo: terminar formalmente la entrevista 2 y comenzar con a completar el SRS.
