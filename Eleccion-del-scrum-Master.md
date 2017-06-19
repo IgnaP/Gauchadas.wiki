@@ -1,0 +1,1 @@
+El scrum master para la segunda demo sera Constanza Martinez.
