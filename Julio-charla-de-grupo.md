@@ -1,0 +1,2 @@
+Fecha: 25 de julio.
+Estuvimos charlando con el grupo sobre algunas dudas que surgieron con las historias de las postulaciones de un usuario y bloquear usuarios. Preguntamos por Slack a los ayudantes y pudieron responder nuestras dudas. Además surgió un problema al subir algunos archivos pero se pudieron resolver rápidamente.
