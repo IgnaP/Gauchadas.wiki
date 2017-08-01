@@ -1,0 +1,2 @@
+Fecha: 31 de Julio 2017
+Estuvimos charlando con el grupo sobre las historias de las reputaciones de los usuarios y terminando de definir algunos detalles para la última demo. Además estuvimos consultando por slack a los ayudantes, sobre estas historias.
