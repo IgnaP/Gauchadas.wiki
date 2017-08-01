@@ -1,0 +1,1 @@
+El scrum master para la tercera demo será Ivana Andrade.
